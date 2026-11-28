@@ -2,6 +2,8 @@
   "name": "agent-migrator",
   "version": "1.0.0",
   "description": "Universal cross-harness migration & conversation archive toolkit for Codex, Claude Code, Antigravity, Cursor, and Gemini CLI.",
+  "homepage": "https://github.com/chy19950722/agent-migrator",
+  "repository": "https://github.com/chy19950722/agent-migrator",
   "license": "MIT",
   "keywords": [
     "migration",

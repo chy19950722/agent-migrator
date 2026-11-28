@@ -17,5 +17,7 @@
     "backup",
     "cross-harness"
   ],
+  "homepage": "https://github.com/chy19950722/agent-migrator",
+  "repository": "https://github.com/chy19950722/agent-migrator",
   "license": "MIT"
 }

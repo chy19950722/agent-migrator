@@ -11,11 +11,7 @@ if ! command -v node >/dev/null 2>&1; then
 fi
 
 if [ ! -f "$CLI_PATH" ]; then
-  REPO_URL="${AGENT_MIGRATOR_REPO:-}"
-  if [ -z "$REPO_URL" ]; then
-    echo "[agent-migrator] Error: Not inside a cloned repo and AGENT_MIGRATOR_REPO is not set." >&2
-    exit 1
-  fi
+  REPO_URL="${AGENT_MIGRATOR_REPO:-https://github.com/chy19950722/agent-migrator.git}"
   WORK_DIR="${HOME}/.agent-migrator"
   if [ -d "${WORK_DIR}/.git" ]; then
     echo "[agent-migrator] Updating checkout in ${WORK_DIR}..."

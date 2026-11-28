@@ -25,5 +25,10 @@
     "migration",
     "conversation-archive"
   ],
+  "homepage": "https://github.com/chy19950722/agent-migrator",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/chy19950722/agent-migrator.git"
+  },
   "license": "MIT"
 }

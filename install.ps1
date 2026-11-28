@@ -1,6 +1,6 @@
 param(
   [string]$Target = "auto",
-  [string]$RepoUrl = $env:AGENT_MIGRATOR_REPO,
+  [string]$RepoUrl = $(if ($env:AGENT_MIGRATOR_REPO) { $env:AGENT_MIGRATOR_REPO } else { "https://github.com/chy19950722/agent-migrator.git" }),
   [switch]$DryRun
 )
 

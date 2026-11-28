@@ -32,11 +32,9 @@
 
 ## 一键安装方式（Node.js >= 18.18.0，零第三方依赖）
 
-> 请将下方 `<YOUR_GITHUB_USER>` 替换为你的 GitHub 用户名。
-
 ### 方式一：本地克隆后一键自动安装到本机所有已装 Harness
 ```bash
-git clone https://github.com/<YOUR_GITHUB_USER>/agent-migrator.git
+git clone https://github.com/chy19950722/agent-migrator.git
 cd agent-migrator
 node install.mjs
 ```
@@ -46,20 +44,20 @@ node install.mjs
 ### 方式二：一行命令远程一键安装
 - **Windows PowerShell**：
   ```powershell
-  $env:AGENT_MIGRATOR_REPO="https://github.com/<YOUR_GITHUB_USER>/agent-migrator.git"; irm "https://raw.githubusercontent.com/<YOUR_GITHUB_USER>/agent-migrator/main/install.ps1" | iex
+  irm "https://raw.githubusercontent.com/chy19950722/agent-migrator/main/install.ps1" | iex
   ```
 - **macOS / Linux**：
   ```bash
-  AGENT_MIGRATOR_REPO="https://github.com/<YOUR_GITHUB_USER>/agent-migrator.git" bash -c "$(curl -fsSL https://raw.githubusercontent.com/<YOUR_GITHUB_USER>/agent-migrator/main/install.sh)"
+  bash -c "$(curl -fsSL https://raw.githubusercontent.com/chy19950722/agent-migrator/main/install.sh)"
   ```
 - **直接通过 `npx` 运行（无需手动克隆）**：
   ```bash
-  npx github:<YOUR_GITHUB_USER>/agent-migrator install --target auto
+  npx github:chy19950722/agent-migrator install --target auto
   ```
 
 ### 方式三：按各 AI 工具原生方式安装
 - **Antigravity**：运行 `node bin/agent-migrator.mjs install --target antigravity`（或直接克隆至 `~/.gemini/config/plugins/agent-migrator`）。
-- **Claude Code**：在 Claude Code 内执行 `/plugin marketplace add <YOUR_GITHUB_USER>/agent-migrator`，然后执行 `/plugin install agent-migrator@agent-migrator`。
+- **Claude Code**：在 Claude Code 内执行 `/plugin marketplace add chy19950722/agent-migrator`，然后执行 `/plugin install agent-migrator@agent-migrator-marketplace`。
 - **Codex / OpenCode / Cursor / Gemini CLI**：运行 `node bin/agent-migrator.mjs install --target codex`（支持 `claude`、`codex`、`cursor`、`gemini`、`shared-agents`、`all`）。
 
 ---

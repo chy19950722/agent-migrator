@@ -6,11 +6,9 @@ Scan, deduplicate, convert, merge, and back up MCP servers, skills, slash comman
 
 ## Quick Install (Node.js >= 18.18.0, Zero Dependencies)
 
-Replace `<YOUR_GITHUB_USER>` with the repository owner:
-
 ### Option 1: Clone & One-Click Install
 ```bash
-git clone https://github.com/<YOUR_GITHUB_USER>/agent-migrator.git
+git clone https://github.com/chy19950722/agent-migrator.git
 cd agent-migrator
 node install.mjs
 ```
@@ -19,20 +17,20 @@ Or run `./install.ps1` (Windows) / `./install.sh` (macOS/Linux).
 ### Option 2: Remote One-Liner
 - **Windows PowerShell**:
   ```powershell
-  $env:AGENT_MIGRATOR_REPO="https://github.com/<YOUR_GITHUB_USER>/agent-migrator.git"; irm "https://raw.githubusercontent.com/<YOUR_GITHUB_USER>/agent-migrator/main/install.ps1" | iex
+  irm "https://raw.githubusercontent.com/chy19950722/agent-migrator/main/install.ps1" | iex
   ```
 - **macOS / Linux**:
   ```bash
-  AGENT_MIGRATOR_REPO="https://github.com/<YOUR_GITHUB_USER>/agent-migrator.git" bash -c "$(curl -fsSL https://raw.githubusercontent.com/<YOUR_GITHUB_USER>/agent-migrator/main/install.sh)"
+  bash -c "$(curl -fsSL https://raw.githubusercontent.com/chy19950722/agent-migrator/main/install.sh)"
   ```
 - **Via `npx`**:
   ```bash
-  npx github:<YOUR_GITHUB_USER>/agent-migrator install --target auto
+  npx github:chy19950722/agent-migrator install --target auto
   ```
 
 ### Option 3: Native Harness Install
-- **Antigravity**: `node bin/agent-migrator.mjs install --target antigravity` (or clone into `~/.gemini/config/plugins/agent-migrator`).
-- **Claude Code**: `/plugin marketplace add <YOUR_GITHUB_USER>/agent-migrator` then `/plugin install agent-migrator@agent-migrator`.
+- **Antigravity**: `node bin/agent-migrator.mjs install --target antigrator` (or clone into `~/.gemini/config/plugins/agent-migrator`).
+- **Claude Code**: `/plugin marketplace add chy19950722/agent-migrator` then `/plugin install agent-migrator@agent-migrator-marketplace`.
 - **Codex / Cursor / Gemini CLI / OpenCode**: `node bin/agent-migrator.mjs install --target all` (or pick `codex`, `cursor`, `gemini`, `shared-agents`).
 
 ## CLI Usage
