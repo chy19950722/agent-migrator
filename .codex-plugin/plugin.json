@@ -1,0 +1,30 @@
+{
+  "name": "agent-migrator",
+  "version": "1.0.0",
+  "description": "Universal cross-harness migration & conversation archive toolkit for Codex, Claude Code, Antigravity, Cursor, and Gemini CLI.",
+  "license": "MIT",
+  "keywords": [
+    "migration",
+    "mcp",
+    "skills",
+    "conversations",
+    "backup"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Agent Migrator",
+    "shortDescription": "Migrate configs and archive conversations across AI coding harnesses",
+    "longDescription": "Scan, deduplicate, convert, and back up MCP servers, skills, commands, subagents, rules, and conversation transcripts across Antigravity, Claude Code, Codex, Cursor, Gemini CLI, and OpenCode.",
+    "category": "Developer Tools",
+    "capabilities": [
+      "Interactive",
+      "Read",
+      "Write"
+    ],
+    "defaultPrompt": [
+      "Scan my existing AI agent configs and conversations",
+      "Migrate my setup into a portable plugin",
+      "Archive my Claude and Codex conversations to Markdown"
+    ]
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "name": "agent-migrator",
+  "description": "Universal cross-harness AI agent migration & conversation archive extension",
+  "version": "1.0.0",
+  "contextFileName": "GEMINI.md"
+}

@@ -1,0 +1,21 @@
+{
+  "name": "agent-migrator",
+  "displayName": "Agent Migrator",
+  "version": "1.0.0",
+  "description": "Scan, migrate, back up, and convert MCP servers, skills, slash commands, subagents, rules, and conversation histories across Antigravity, Claude Code, Codex, Cursor, Gemini CLI, and OpenCode.",
+  "suggestedPrompts": [
+    "Scan all my Claude Code, Codex, Cursor, and Gemini CLI configs and conversations",
+    "Migrate my AI agent skills, MCPs, rules, and subagents into a portable Antigravity plugin",
+    "Export and index my historical Claude Code and Codex conversations into Markdown backups"
+  ],
+  "category": "Productivity",
+  "keywords": [
+    "migration",
+    "mcp",
+    "skills",
+    "conversations",
+    "backup",
+    "cross-harness"
+  ],
+  "license": "MIT"
+}

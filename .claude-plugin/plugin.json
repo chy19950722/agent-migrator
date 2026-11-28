@@ -1,0 +1,14 @@
+{
+  "name": "agent-migrator",
+  "description": "Universal cross-harness migration & conversation archive plugin for Claude Code, Codex, Antigravity, Cursor, Gemini CLI, and OpenCode.",
+  "version": "1.0.0",
+  "license": "MIT",
+  "keywords": [
+    "migration",
+    "mcp",
+    "skills",
+    "subagents",
+    "conversations",
+    "backup"
+  ]
+}
